@@ -1,0 +1,12 @@
+                          Duplicated values were found in Source Data study_mock as following                           
+
+
+  Obs        PT        CPEVENT  ACTEVENT  REPEATSN
+-----  --------  -------------  --------  --------
+    1  10011001  ADVERSE_EVENT         1         1
+
+                          Duplicated values were found in Source Data study_clean as following                          
+
+
+No observations in dataset.
+

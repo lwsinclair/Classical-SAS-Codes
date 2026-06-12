@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T16:40:00Z",
+  "_captured_run_id": "r_019ebcb0fd927d80a9744ebaa4777583",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "1 duplicate observations were output to DUPOUT dataset",
+    "Wrote tmp (6 rows, 4 columns)",
+    "Read 5 rows from study_clean",
+    "PROC SORT completed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

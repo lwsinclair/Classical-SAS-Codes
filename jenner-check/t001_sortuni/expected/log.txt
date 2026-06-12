@@ -1,0 +1,61 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA study_mock
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote study_mock (7 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=study_mock
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 1 duplicate observations were output to DUPOUT dataset.
+NOTE: 1 duplicate observations were deleted.
+NOTE: Read 7 rows from study_mock.
+NOTE: Wrote tmp (6 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from tmp2.
+NOTE: Wrote _null_ (0 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to --- Check with duplicate keys (expect duplicate report) ---.
+NOTE: Option TITLE changed to Duplicated values were found in Source Data study_mock as following.
+NOTE: PROC PRINT data=tmp2
+
+NOTE: PROC PRINT completed: 1 observations printed, 4 variables
+NOTE: DATA study_clean
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote study_clean (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to --- Check with unique keys (expect success message) ---.
+NOTE: PROC SORT data=study_clean
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 5 rows from study_clean.
+NOTE: Wrote tmp (5 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 0 rows from tmp2.
+NOTE: Wrote _null_ (0 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Duplicated values were found in Source Data study_clean as following.
+NOTE: PROC PRINT data=tmp2
+

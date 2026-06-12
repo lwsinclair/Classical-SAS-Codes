@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sortuni",
+  "source_file": "002sortuni.sas",
+  "source_blob_sha": "",
+  "source_commit": "37a2a10",
+  "tier": "real_data",
+  "notes": "sortuni macro from 002sortuni.sas — checks for duplicate keys in a dataset. Mock clinical study data (7 rows with 1 intentional duplicate, plus a clean 5-row dataset) replaces dataprot.tmm_p from the original call. Path rewrite only; macro logic is verbatim."
+}
